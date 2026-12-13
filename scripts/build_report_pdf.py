@@ -483,7 +483,7 @@ def build_html_and_md() -> tuple[str, str]:
   <h3>附录 A：代码链接、仓库结构与复现运行说明</h3>
   <p>项目提供完整的源代码、训练好的 6 组模型权重文件、自动化评测脚本与详细 <code>README.md</code>：</p>
   <ul>
-    <li><b>代码仓库链接</b>：<code>[提交前请在此处填入你的 GitHub / Gitee 仓库地址]</code></li>
+    <li><b>代码仓库链接</b>：<a href="https://github.com/clin6882/face-access">https://github.com/clin6882/face-access</a></li>
     <li><b>环境安装</b>：Python 3.10+，执行 <code>pip install -r requirements.txt</code> 安装 PyTorch、Torchvision、Scikit-Learn、OpenCV、Streamlit 等依赖。</li>
     <li><b>启动交互门禁前端</b>：在项目根目录执行 <code>streamlit run app.py</code>，浏览器访问 <code>http://localhost:8501</code> 即可体验全部门禁识别、住户登记、模型切换与实验看板功能。</li>
     <li><b>从零复现数据、训练与图表</b>：执行 <code>python scripts/download_and_prepare.py</code> 自动下载并按身份无泄漏划分数据；执行 <code>python scripts/run_all_experiments.py</code> 一键复现 M1~M6 训练、LFW 与开放集门禁评估及全部图表生成。</li>
