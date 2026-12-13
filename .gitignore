@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/raw/
+data/processed/
+data/dorm_db/
+*.part
+*.part.meta
+*.part.ranges
+.streamlit/
+checkpoints/*/last.pt
+report/
+
+

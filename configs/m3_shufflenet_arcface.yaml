@@ -1,0 +1,18 @@
+name: m3_shufflenet_arcface
+title: "M3: ShuffleNetV2 (微调) + ArcFace"
+backbone: shufflenet_v2
+head: arcface
+emb_dim: 512
+epochs: 8
+batch_size: 128
+optimizer: adamw
+lr: 0.0012
+backbone_lr_mult: 0.5
+weight_decay: 0.01
+warmup_epochs: 1
+aug: true
+s: 30.0
+m: 0.35
+margin_warmup_epochs: 2
+seed: 42
+threads: 16

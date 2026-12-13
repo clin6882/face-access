@@ -1,0 +1,36 @@
+{
+  "config": {
+    "backbone": "resnet18",
+    "head": "arcface",
+    "emb_dim": 512,
+    "epochs": 12,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "lr": 0.001,
+    "backbone_lr_mult": 0.4,
+    "momentum": 0.9,
+    "weight_decay": 0.01,
+    "warmup_epochs": 1,
+    "aug": true,
+    "s": 30.0,
+    "m": 0.4,
+    "margin_warmup_epochs": 2,
+    "seed": 42,
+    "threads": 16,
+    "val_pairs": 3000,
+    "name": "m5_resnet18_arcface",
+    "title": "M5: ResNet-18 (微调) + ArcFace"
+  },
+  "n_params": 15372864,
+  "best_val_auc": 0.8199145000000001,
+  "val_metrics": {
+    "auc": 0.8199145000000001,
+    "eer": 0.2623333333333333,
+    "best_acc": 0.7415,
+    "tar@far=0.1": 0.55,
+    "tar@far=0.01": 0.22166666666666668,
+    "tar@far=0.001": 0.07066666666666667
+  },
+  "train_minutes": 10.275778889656067,
+  "recommended_threshold": 0.493
+}

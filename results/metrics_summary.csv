@@ -1,0 +1,7 @@
+﻿name,title,short_name,params_M,train_minutes,lfw_acc_10fold,lfw_acc_std,lfw_auc,lfw_eer,lfw_tar_far1,lfw_tar_far10,door_closed_top1,door_threshold,door_far,door_frr,door_eer,door_open_overall_acc,detect_ms,embed_ms,match_ms,total_ms
+m1_pca_lda,M1: PCA(Eigenfaces) + LDA 子空间 (传统机器学习),M1: PCA+LDA,0.0,0.04,0.7625,0.02,0.8422,0.235,0.3553,0.6133,0.4929,0.344,0.1754,0.5321,0.3469,0.5166,1.89,1.01,0.004,2.91
+m2_small_cnn_softmax,M2: SmallCNN (从零训练) + Softmax,M2: SmallCNN+Softmax,7.6,18.58,0.8927,0.0154,0.961,0.105,0.6333,0.891,0.8393,0.474,0.2456,0.1964,0.2124,0.7428,1.89,6.15,0.004,8.04
+m3_shufflenet_arcface,M3: ShuffleNetV2 (轻量微调) + ArcFace,M3: ShuffleNetV2+ArcFace,3.35,2.62,0.8598,0.0139,0.9356,0.1412,0.506,0.8177,0.675,0.409,0.3158,0.1714,0.2218,0.6319,1.89,9.96,0.004,11.86
+m4_resnet18_softmax,M4: ResNet-18 (预训练微调) + Softmax,M4: ResNet18+Softmax,15.37,5.68,0.8727,0.0166,0.9461,0.128,0.5523,0.847,0.7179,0.428,0.4795,0.0857,0.233,0.6275,1.89,9.81,0.004,11.71
+m5_resnet18_arcface,M5: ResNet-18 (预训练微调) + ArcFace [推荐],M5: ResNet18+ArcFace,15.37,10.28,0.8858,0.0182,0.95,0.1157,0.5803,0.8713,0.7107,0.493,0.2924,0.2393,0.2572,0.643,1.89,10.13,0.004,12.02
+m6_resnet18_arcface_noaug,M6: ResNet-18 + ArcFace (无数据增强消融),M6: ResNet18+ArcFace(无增强),15.37,5.71,0.8658,0.0141,0.9362,0.1377,0.534,0.8347,0.7071,0.433,0.3158,0.2893,0.3009,0.6098,1.89,10.11,0.004,12.01

@@ -1,0 +1,36 @@
+{
+  "config": {
+    "backbone": "small_cnn",
+    "head": "softmax",
+    "emb_dim": 512,
+    "epochs": 15,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "lr": 0.0015,
+    "backbone_lr_mult": 1.0,
+    "momentum": 0.9,
+    "weight_decay": 0.005,
+    "warmup_epochs": 1,
+    "aug": true,
+    "s": 30.0,
+    "m": 0.4,
+    "margin_warmup_epochs": 2,
+    "seed": 42,
+    "threads": 16,
+    "val_pairs": 3000,
+    "name": "m2_small_cnn_softmax",
+    "title": "M2: SmallCNN (从零训练) + Softmax"
+  },
+  "n_params": 7597280,
+  "best_val_auc": 0.8533373333333334,
+  "val_metrics": {
+    "auc": 0.8533373333333334,
+    "eer": 0.22833333333333336,
+    "best_acc": 0.7746666666666666,
+    "tar@far=0.1": 0.597,
+    "tar@far=0.01": 0.3006666666666667,
+    "tar@far=0.001": 0.177
+  },
+  "train_minutes": 18.5830779115359,
+  "recommended_threshold": 0.474
+}

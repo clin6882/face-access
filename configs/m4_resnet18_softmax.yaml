@@ -1,0 +1,15 @@
+name: m4_resnet18_softmax
+title: "M4: ResNet-18 (微调) + Softmax"
+backbone: resnet18
+head: softmax
+emb_dim: 512
+epochs: 8
+batch_size: 128
+optimizer: adamw
+lr: 0.001
+backbone_lr_mult: 0.4
+weight_decay: 0.01
+warmup_epochs: 1
+aug: true
+seed: 42
+threads: 16

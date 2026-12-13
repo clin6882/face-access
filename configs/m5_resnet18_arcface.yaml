@@ -1,0 +1,18 @@
+name: m5_resnet18_arcface
+title: "M5: ResNet-18 (微调) + ArcFace"
+backbone: resnet18
+head: arcface
+emb_dim: 512
+epochs: 12
+batch_size: 128
+optimizer: adamw
+lr: 0.001
+backbone_lr_mult: 0.4
+weight_decay: 0.01
+warmup_epochs: 1
+aug: true
+s: 30.0
+m: 0.40
+margin_warmup_epochs: 2
+seed: 42
+threads: 16

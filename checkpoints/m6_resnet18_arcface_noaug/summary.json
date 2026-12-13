@@ -1,0 +1,36 @@
+{
+  "config": {
+    "backbone": "resnet18",
+    "head": "arcface",
+    "emb_dim": 512,
+    "epochs": 8,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "lr": 0.001,
+    "backbone_lr_mult": 0.4,
+    "momentum": 0.9,
+    "weight_decay": 0.01,
+    "warmup_epochs": 1,
+    "aug": false,
+    "s": 30.0,
+    "m": 0.4,
+    "margin_warmup_epochs": 2,
+    "seed": 42,
+    "threads": 16,
+    "val_pairs": 3000,
+    "name": "m6_resnet18_arcface_noaug",
+    "title": "M6: ResNet-18 + ArcFace (无数据增强)"
+  },
+  "n_params": 15372864,
+  "best_val_auc": 0.8044248888888889,
+  "val_metrics": {
+    "auc": 0.8044248888888889,
+    "eer": 0.272,
+    "best_acc": 0.7336666666666667,
+    "tar@far=0.1": 0.519,
+    "tar@far=0.01": 0.192,
+    "tar@far=0.001": 0.06366666666666666
+  },
+  "train_minutes": 5.708930643399556,
+  "recommended_threshold": 0.433
+}

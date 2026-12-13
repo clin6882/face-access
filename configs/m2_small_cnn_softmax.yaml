@@ -1,0 +1,15 @@
+name: m2_small_cnn_softmax
+title: "M2: SmallCNN (从零训练) + Softmax"
+backbone: small_cnn
+head: softmax
+emb_dim: 512
+epochs: 15
+batch_size: 128
+optimizer: adamw
+lr: 0.0015
+backbone_lr_mult: 1.0
+weight_decay: 0.005
+warmup_epochs: 1
+aug: true
+seed: 42
+threads: 16

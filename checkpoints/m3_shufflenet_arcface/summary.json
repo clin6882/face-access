@@ -1,0 +1,36 @@
+{
+  "config": {
+    "backbone": "shufflenet_v2",
+    "head": "arcface",
+    "emb_dim": 512,
+    "epochs": 8,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "lr": 0.0012,
+    "backbone_lr_mult": 0.5,
+    "momentum": 0.9,
+    "weight_decay": 0.01,
+    "warmup_epochs": 1,
+    "aug": true,
+    "s": 30.0,
+    "m": 0.35,
+    "margin_warmup_epochs": 2,
+    "seed": 42,
+    "threads": 16,
+    "val_pairs": 3000,
+    "name": "m3_shufflenet_arcface",
+    "title": "M3: ShuffleNetV2 (微调) + ArcFace"
+  },
+  "n_params": 3353828,
+  "best_val_auc": 0.8034833333333333,
+  "val_metrics": {
+    "auc": 0.8034833333333333,
+    "eer": 0.2748333333333334,
+    "best_acc": 0.7268333333333333,
+    "tar@far=0.1": 0.496,
+    "tar@far=0.01": 0.182,
+    "tar@far=0.001": 0.08833333333333333
+  },
+  "train_minutes": 2.617863190174103,
+  "recommended_threshold": 0.409
+}

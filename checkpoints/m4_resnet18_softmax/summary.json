@@ -1,0 +1,36 @@
+{
+  "config": {
+    "backbone": "resnet18",
+    "head": "softmax",
+    "emb_dim": 512,
+    "epochs": 8,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "lr": 0.001,
+    "backbone_lr_mult": 0.4,
+    "momentum": 0.9,
+    "weight_decay": 0.01,
+    "warmup_epochs": 1,
+    "aug": true,
+    "s": 30.0,
+    "m": 0.4,
+    "margin_warmup_epochs": 2,
+    "seed": 42,
+    "threads": 16,
+    "val_pairs": 3000,
+    "name": "m4_resnet18_softmax",
+    "title": "M4: ResNet-18 (微调) + Softmax"
+  },
+  "n_params": 15372864,
+  "best_val_auc": 0.8359772222222221,
+  "val_metrics": {
+    "auc": 0.8359772222222221,
+    "eer": 0.2483333333333333,
+    "best_acc": 0.7568333333333334,
+    "tar@far=0.1": 0.5673333333333334,
+    "tar@far=0.01": 0.25133333333333335,
+    "tar@far=0.001": 0.09266666666666666
+  },
+  "train_minutes": 5.675702897707621,
+  "recommended_threshold": 0.428
+}

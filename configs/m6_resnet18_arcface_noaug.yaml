@@ -1,0 +1,18 @@
+name: m6_resnet18_arcface_noaug
+title: "M6: ResNet-18 + ArcFace (无数据增强)"
+backbone: resnet18
+head: arcface
+emb_dim: 512
+epochs: 8
+batch_size: 128
+optimizer: adamw
+lr: 0.001
+backbone_lr_mult: 0.4
+weight_decay: 0.01
+warmup_epochs: 1
+aug: false
+s: 30.0
+m: 0.40
+margin_warmup_epochs: 2
+seed: 42
+threads: 16

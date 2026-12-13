@@ -1,0 +1,22 @@
+{
+  "config": {
+    "name": "m1_pca_lda",
+    "backbone": "pca_lda",
+    "head": "lda_cosine",
+    "emb_dim": 128,
+    "n_pca": 256,
+    "img_size": 64,
+    "explained_variance_ratio_sum": 0.9530749917030334
+  },
+  "best_val_auc": 0.7237089999999999,
+  "val_metrics": {
+    "auc": 0.7237089999999999,
+    "eer": 0.3446666666666667,
+    "best_acc": 0.6743333333333333,
+    "tar@far=0.1": 0.3873333333333333,
+    "tar@far=0.01": 0.15233333333333332,
+    "tar@far=0.001": 0.056666666666666664
+  },
+  "train_minutes": 0.03852328856786092,
+  "recommended_threshold": 0.344
+}
